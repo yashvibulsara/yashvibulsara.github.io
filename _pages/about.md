@@ -35,7 +35,7 @@ I am an **[MSc Photonics](https://www.uni-jena.de/6770/m-sc-photonics) student a
 
 I completed my **BSc (Hons.) in Physics** at **Pandit Deendayal Energy University, India**, where I graduated as a **Gold Medalist**. During my undergraduate studies, I developed a strong interest in experimental optics through research on the **linear and nonlinear optical properties of ferrite-based thin films** and **laser-induced breakdown spectroscopy (LIBS)**.
 
-My current research interests are shaped primarily by my work at **Friedrich Schiller University Jena**, where I investigate **hybrid semiconductor systems** combining **two-dimensional transition-metal dichalcogenides (TMDs)** with **one-dimensional nanowires**. I am particularly interested in **1D–2D heterostructures**, **nanoscale field-effect devices**, **light–matter interaction in low-dimensional materials**, and **optoelectronic and nanophotonic** device concepts.
+My current Master's thesis focuses on **gate-dependent optical emission and lasing in a monolayer WSe₂–ZnO nanowire hybrid structure**, exploring the potential for electrically controlled nanoscale light sources. I am particularly interested in **1D–2D heterostructures**, **nanoscale field-effect devices**, **light–matter interactions in low-dimensional materials**, and **optoelectronic and nanophotonic device concepts**.
 
 I like to read **suspence-novels** and watch **star-wars** with my loved ones.
 
