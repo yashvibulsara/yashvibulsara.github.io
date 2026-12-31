@@ -2,12 +2,14 @@ cv:
   name: Yashvi Bulsara
   label: MSc Photonics Student
   email: yashvi.bulsara@hotmail.com
+  phone: "+49 162 1586625"
   location: Jena, Germany
+  website: https://yashvibulsara.github.io
   image: ""
   summary: >
-    MSc Photonics student at Friedrich Schiller University Jena with a background in physics
-    and research interests in nanophotonics, optical materials, semiconductor nanostructures,
-    and optoelectronic devices.
+    MSc Photonics student at Friedrich Schiller University Jena, with expected graduation in May 2027.
+    Research interests include nanophotonics, nonlinear and ultrafast optics, light–matter interactions,
+    semiconductor optics, and optical spectroscopy.
 
   social_networks:
     - network: GitHub
@@ -24,6 +26,9 @@ cv:
         studyType: Master of Science
         start_date: 2024-09
         end_date: present
+        highlights:
+          - "Expected graduation: May 2027"
+          - "Current grade: 1.8; internship: 1.3; research project: 1.3 (German grading system)"
 
       - institution: Pandit Deendayal Energy University (NAAC A++)
         location: Gandhinagar, India
@@ -32,146 +37,144 @@ cv:
         studyType: Bachelor of Science (Hons.)
         start_date: 2020-08
         end_date: 2024-06
-        score: "CGPA: 9.90"
         highlights:
-          - Gold Medalist
+          - "Gold Medalist; CGPA: 9.90/10.0"
 
     Experience:
+      - company: GUFOS (Group of Ultrafast Optical Spectroscopy), Friedrich Schiller University Jena
+        position: Master's Thesis
+        location: Jena, Germany
+        start_date: 2026-11
+        end_date: present
+        summary: >
+          Controlling light at the Nanoscale: Gate-Dependent Optical Emission and Lasing Investigations
+          in a Monolayer WSe₂–ZnO Nanowire Hybrid Structure
+        highlights:
+          - Investigate optical amplification and lasing behaviour in ZnO nanowire–WSe₂ hybrid heterostructures towards the development of electrically tunable nanoscale light sources.
+          - Explore electrostatic control of hybrid lasing through gate-dependent optical measurements, focusing on the influence of interfacial charge transfer on nanowire emission and lasing behaviour.
+          - Characterise hybrid lasing behaviour through spectral analysis of emission intensity and lasing modes to elucidate the optical response of the heterostructure.
+          - Assess device stability, emission degradation and reproducibility to identify limitations towards electrically controlled nanoscale lasing.
+
       - company: INNOVENT e.V. – Technologieentwicklung
         position: Student Research Assistant
         location: Jena, Germany
         start_date: 2025-11
         end_date: present
-        summary: >
-          Process analysis of Pyrosil films on glass using Brewster Angle Reflectometry
-          in the Magnetics and Optics Department (MOS).
+        summary: Optical Characterisation of Pyrosil Coatings using Brewster Angle Reflectometry
         highlights:
-          - Characterization of Pyrosil coatings deposited via Catalytic Chemical Vapor Deposition (CCVD)
-          - Optical measurements using Brewster Angle Reflectometry, followed by data processing and analysis
-          - Determination of film thickness, refractive index, and surface properties
-          - Evaluation of correlations between deposition parameters and optical performance
-
-      - company: GUFOS group (IFK), Friedrich Schiller University Jena
-        position: Master Student Intern
-        location: Jena, Germany
-        start_date: 2025-04
-        end_date: present
-        summary: >
-          Hybrid transition-metal dichalcogenide (TMD) / nanowire (NW) field-effect transistors (FETs).
-        highlights:
-          - Development of hybrid FETs by integrating 2D TMDs with 1D nanowires
-          - Combining electrostatic gate control of TMDs with high carrier mobility of nanowires
-          - Material synthesis, device fabrication, and characterization
-          - Hands-on experience in cleanroom processes and building and testing nanoscale FET devices
+          - Conduct laser-based Brewster Angle Reflectometry (BAR) measurements to investigate the optical properties of nanometre-scale SiO₂ coatings deposited on glass substrates.
+          - Perform quantitative analysis of angle-dependent reflectance curves, reflectance minima, Brewster-angle shifts and spatially resolved reflectance maps using MATLAB to evaluate coating homogeneity.
+          - Employ Effective Medium Theory (EMT) and Rigorous Coupled-Wave Analysis (RCWA) models to investigate coating thickness, effective refractive index and structural properties.
+          - Investigate the relationship between deposition parameters, particularly precursor concentration and coating speed, and the resulting thin-film thickness, refractive index and optical characteristics.
 
     Projects:
-      - name: Bachelor Thesis — Linear and Nonlinear Optical Properties of Ferrite-Based Thin Films
+      - name: Master's Research Lab — Fabrication and Characterisation of ZnO Nanowire–Monolayer WSe₂ Hybrid Field-Effect Transistors
+        start_date: 2025-11
+        end_date: 2026-05
+        summary: GUFOS (Group of Ultrafast Optical Spectroscopy), Friedrich Schiller University Jena, Germany.
+        highlights:
+          - Fabricated hybrid 1D–2D semiconductor field-effect transistors integrating ZnO nanowires, monolayer WSe₂ and hBN.
+          - Demonstrated gate-dependent modulation of near-band-edge and deep-level defect emission through ultraviolet photoluminescence spectroscopy.
+          - Investigated interfacial charge transfer and the possible influence of trap states on the optical emission characteristics of hybrid heterostructures.
+
+      - name: Master's Internship — Fabrication and Characterisation of Monolayer WSe₂ Field-Effect Transistors
+        start_date: 2025-04
+        end_date: 2025-10
+        summary: GUFOS (Group of Ultrafast Optical Spectroscopy), Friedrich Schiller University Jena, Germany.
+        highlights:
+          - Fabricated monolayer WSe₂ field-effect transistors and characterised their electrical transport properties, including carrier mobility, threshold voltage and hysteresis.
+          - Investigated exciton–trion emission characteristics using gate- and excitation-power-dependent photoluminescence spectroscopy.
+
+      - name: "Bachelor's Thesis: Investigation of Linear and Nonlinear Optical Properties of Ferrite-Based Thin Films"
         start_date: 2023-07
         end_date: 2024-05
-        summary: >
-          Investigated linear and nonlinear optical properties of monolayer and multilayer
-          ferrite-based thin films and devices, with potential applications in optoelectronics.
         highlights:
-          - Characterized monolayered and multilayered ferrite-based thin films
-          - Used Z-Scan, UV-Visible spectroscopy, and related optical techniques available at the institute
+          - Investigated linear and nonlinear optical properties of ferrite-based thin films using Z-Scan measurements to determine nonlinear refractive index (n₂) and self-focusing effects.
+          - Characterised optical and structural properties using UV–Visible spectroscopy, XRD, FTIR and SEM.
 
-      - name: Laser-Induced Breakdown Spectroscopy for Trace Metals in Liquids
+      - name: Laser-Induced Breakdown Spectroscopy for Trace Metal Analysis in Liquids
         start_date: 2022-01
         end_date: 2023-01
-        summary: >
-          Student Research Programme project (Office of Dean R&D) exploring Enhanced LIBS
-          for liquid samples; team research grant of INR 75,000.
         highlights:
-          - Upgraded a standard LIBS setup by adding a nebulizer for aerosol-LIBS measurements
-          - Applied aerosol LIBS principles to analyze trace metals in liquid samples
+          - Modified a Laser-Induced Breakdown Spectroscopy (LIBS) setup by integrating a nebuliser for liquid sample analysis.
+          - As part of a student research team, secured INR 75,000 in funding through the university's Student Research Programme to develop an aerosol-based LIBS setup.
 
     Conference Presentations:
       - label: "Mar 2026 · Dresden, Germany"
         details: >
-          Optical Properties of a Transition-Metal Dichalcogenide ZnO Nanowire Field-Effect Transistor (Poster),
           DPG Spring Meeting 2026 – Deutsche Physikalische Gesellschaft.
-          Presented research on hybrid ZnO nanowire–WSe₂ FETs; investigated photoluminescence and
-          gate-dependent optical behavior in 1D–2D heterostructures; demonstrated device fabrication,
-          electrical characterization, and optical measurements for nanoscale photonic devices.
+          Optical Properties of a Transition-Metal Dichalcogenide ZnO Nanowire Field-Effect Transistor.
+          Presented the fabrication and optical characterisation of a ZnO–WSe₂ hybrid field-effect transistor,
+          demonstrating gate-dependent PL modulation.
+
+      - label: "Aug 2026 · Gera, Germany"
+        details: >
+          DoKDoK 2026.
+          Optical Properties of a Transition-Metal Dichalcogenide ZnO Nanowire Field-Effect Transistor.
+          Presented gate-dependent PL modulation, charge-transfer effects, and device stability investigations
+          in ZnO–WSe₂ hybrid structures.
+
+      - label: "Sep 2026 · Berlin, Germany"
+        details: >
+          ICCG 2026 – 15th International Conference on Coatings on Glass and Plastics.
+          Brewster Angle Reflectometry for Pyrosil Coating characterization on Glass.
+          Co-authored a poster on Brewster Angle Reflectometry for evaluating Pyrosil coating thickness,
+          homogeneity, and optical properties.
 
     Workshops & Summer Schools:
-      - label: "Sep 2025 · Freiburg, Karlsruhe & Aachen, Germany"
+      - label: "Sep 2025 · Germany"
         details: >
-          Fraunhofer Photonica Summer School (Fraunhofer IPM, IOSB, and ILT).
-          Covered laser-based light sources, LIDAR, holography, nonlinear optics, optical metrology,
-          infrared technologies, crystal growth, and quantum photonics, with lectures, lab demonstrations,
-          and discussions with Fraunhofer researchers. Hands-on experience in optical inspection,
-          spectroscopic techniques, and laser applications.
+          Fraunhofer Photonica Summer School 2025 (Fraunhofer IPM, IOSB, and ILT).
+          Participated in lectures and laboratory demonstrations covering laser technologies, LiDAR,
+          holography, nonlinear optics, and quantum photonics.
+          Gained exposure to optical metrology, spectroscopic techniques, and industrial photonics applications.
 
     Skills:
-      - name: Programming Languages
+      - name: Programming & Data Analysis
         keywords:
           - Python
-          - C
-
-      - name: Software
-        keywords:
-          - Origin
-          - QGIS
-          - Zemax OpticStudio
-          - OpenGrADS
-          - Arduino IDE
           - MATLAB
+          - C
+          - Origin
 
-      - name: Techniques
+      - name: Optical Characterisation
         keywords:
+          - Photoluminescence (PL)
+          - Brewster Angle Reflectometry
           - Z-Scan
-          - UV-Visible Spectroscopy
+          - UV–Visible Spectroscopy
           - Raman Spectroscopy
-          - FTIR
-          - SEM
-          - XRD
+          - Fourier-Transform Infrared Spectroscopy (FTIR)
 
-      - name: Documentation
+      - name: Material Characterisation
+        keywords:
+          - Scanning Electron Microscopy (SEM)
+          - X-Ray Diffraction (XRD)
+
+      - name: Nanofabrication
+        keywords:
+          - 2D Material Transfer
+          - Nanowire Transfer
+          - Nanoscale Field-Effect Transistor Fabrication
+
+      - name: Optical Design Software
+        keywords:
+          - Zemax OpticStudio
+
+      - name: Scientific Documentation
         keywords:
           - LaTeX
-          - MS Office 365
-
-      - name: Soft Skills
-        keywords:
-          - Leadership
-          - Organizational Skills
-          - Communication
-          - Time Management
-          - Analytical Thinking
-          - Problem Solving
-
-    Positions of Responsibility:
-      - label: "Dec 2022 – Dec 2024"
-        details: "Student Member, Board of Studies — Department of Physics, PDEU (Gandhinagar, India)"
-
-      - label: "May 2021 – Dec 2023"
-        details: "Editorial Team — Physitien, Physics Newsletter, PDEU"
-
-      - label: "Jun 2022 – Jun 2023"
-        details: "President — Nucleus, The Physics Club of PDEU"
-
-      - label: "Aug 2021 – Jun 2022"
-        details: "Operations Head — Nucleus, The Physics Club of PDEU"
-
-      - label: "Sep 2022"
-        details: "Student Volunteer — International Conference on Condensed Matter and Device Physics (2023), PDEU"
-
-      - label: "School years"
-        details: "School Council — Shree Vallabh Ashram MGM and VN Savani School"
+          - Microsoft Office 365
 
     Languages:
       - name: English
-        summary: "C1; IELTS 7.5"
-
-      - name: Hindi
-        summary: "Native / fluent"
-
-      - name: Gujarati
-        summary: "Native / fluent"
+        summary: C1
 
       - name: German
-        summary: "A2"
+        summary: A2
 
-      - name: French
-        summary: "A2"
+      - name: Hindi
+        summary: Native
+
+      - name: Gujarati
+        summary: Native
